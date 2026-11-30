@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="190" viewBox="0 0 340 190" role="img" aria-labelledby="title desc" font-family="Segoe UI,Arial,sans-serif">
 <title id="title">Most Used Languages</title>
-<desc id="desc">Public non-fork projects including Plandillo, by code size. Go 51.13%, TypeScript 39.60%, JavaScript 4.26%, Astro 2.64%, CSS 0.90%, PLpgSQL 0.69%, Shell 0.22%, Makefile 0.20%.</desc>
+<desc id="desc">Public non-fork projects including Plandillo, by code size. Go 53.60%, TypeScript 37.90%, JavaScript 3.85%, Astro 2.39%, CSS 0.82%, PLpgSQL 0.73%, Shell 0.19%, Makefile 0.18%.</desc>
 <rect x=".5" y=".5" width="339" height="189" rx="5" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="31" font-size="18" font-weight="600" fill="#64ffda">Most Used Languages</text>
 <text x="22" y="51" font-size="11" fill="#a0acb8">Public projects · by code size</text>
 <defs><clipPath id="bar"><rect x="22" y="65" width="296" height="9" rx="4.5"/></clipPath></defs>
 <g clip-path="url(#bar)"><rect x="22" y="65" width="296" height="9" fill="#687582"/>
-<rect x="22.0000" y="65" width="151.3339" height="9" fill="#00ADD8"/>
-<rect x="173.3339" y="65" width="117.2161" height="9" fill="#3178c6"/>
-<rect x="290.5500" y="65" width="12.6022" height="9" fill="#f1e05a"/>
-<rect x="303.1523" y="65" width="7.8237" height="9" fill="#ff5a03"/>
-<rect x="310.9760" y="65" width="2.6718" height="9" fill="#663399"/>
-<rect x="313.6478" y="65" width="2.0568" height="9" fill="#336790"/>
-<rect x="315.7046" y="65" width="0.6376" height="9" fill="#89e051"/>
-<rect x="316.3421" y="65" width="0.5795" height="9" fill="#427819"/>
+<rect x="22.0000" y="65" width="158.6497" height="9" fill="#00ADD8"/>
+<rect x="180.6497" y="65" width="112.1871" height="9" fill="#3178c6"/>
+<rect x="292.8368" y="65" width="11.4022" height="9" fill="#f1e05a"/>
+<rect x="304.2390" y="65" width="7.0787" height="9" fill="#ff5a03"/>
+<rect x="311.3177" y="65" width="2.4174" height="9" fill="#663399"/>
+<rect x="313.7351" y="65" width="2.1669" height="9" fill="#336790"/>
+<rect x="315.9019" y="65" width="0.5769" height="9" fill="#89e051"/>
+<rect x="316.4788" y="65" width="0.5456" height="9" fill="#427819"/>
 </g>
 <circle cx="26" cy="97" r="4.5" fill="#00ADD8"/>
-<text x="36" y="101" fill="#c9d1d9" font-size="12">Go 51.13%</text>
+<text x="36" y="101" fill="#c9d1d9" font-size="12">Go 53.60%</text>
 <circle cx="26" cy="119" r="4.5" fill="#3178c6"/>
-<text x="36" y="123" fill="#c9d1d9" font-size="12">TypeScript 39.60%</text>
+<text x="36" y="123" fill="#c9d1d9" font-size="12">TypeScript 37.90%</text>
 <circle cx="26" cy="141" r="4.5" fill="#f1e05a"/>
-<text x="36" y="145" fill="#c9d1d9" font-size="12">JavaScript 4.26%</text>
+<text x="36" y="145" fill="#c9d1d9" font-size="12">JavaScript 3.85%</text>
 <circle cx="26" cy="163" r="4.5" fill="#ff5a03"/>
-<text x="36" y="167" fill="#c9d1d9" font-size="12">Astro 2.64%</text>
+<text x="36" y="167" fill="#c9d1d9" font-size="12">Astro 2.39%</text>
 <circle cx="176" cy="97" r="4.5" fill="#663399"/>
-<text x="186" y="101" fill="#c9d1d9" font-size="12">CSS 0.90%</text>
+<text x="186" y="101" fill="#c9d1d9" font-size="12">CSS 0.82%</text>
 <circle cx="176" cy="119" r="4.5" fill="#336790"/>
-<text x="186" y="123" fill="#c9d1d9" font-size="12">PLpgSQL 0.69%</text>
+<text x="186" y="123" fill="#c9d1d9" font-size="12">PLpgSQL 0.73%</text>
 <circle cx="176" cy="141" r="4.5" fill="#89e051"/>
-<text x="186" y="145" fill="#c9d1d9" font-size="12">Shell 0.22%</text>
+<text x="186" y="145" fill="#c9d1d9" font-size="12">Shell 0.19%</text>
 <circle cx="176" cy="163" r="4.5" fill="#427819"/>
-<text x="186" y="167" fill="#c9d1d9" font-size="12">Makefile 0.20%</text>
+<text x="186" y="167" fill="#c9d1d9" font-size="12">Makefile 0.18%</text>
 </svg>
