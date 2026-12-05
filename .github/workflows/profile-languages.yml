@@ -1,10 +1,11 @@
-name: Profile languages
+name: Profile cards
 
 on:
   push:
     branches: [main]
     paths:
       - .github/scripts/language_card.py
+      - .github/scripts/stats_card.py
       - .github/workflows/profile-languages.yml
   schedule:
     - cron: '43 3 * * *'
@@ -29,13 +30,17 @@ jobs:
         run: python3 .github/scripts/language_card.py "$GITHUB_REPOSITORY" dist/most-used-languages.svg
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Publish the completed card
+      - name: Read profile statistics and render SVG
+        run: python3 .github/scripts/stats_card.py "$GITHUB_REPOSITORY_OWNER" dist/github-stats.svg
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish the completed cards
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
           target_branch: output
           build_dir: dist
           keep_history: true
           allow_empty_commit: false
-          commit_message: Update most used languages
+          commit_message: Update profile cards
         env:
           GITHUB_TOKEN: ${{ github.token }}
