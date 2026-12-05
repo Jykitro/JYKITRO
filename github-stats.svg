@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="190" viewBox="0 0 340 190" role="img" aria-labelledby="title desc" font-family="Segoe UI,Arial,sans-serif">
+<title id="title">GitHub Stats</title>
+<desc id="desc">Stars on public projects 3, Contributions in the last year 3,987, Pull requests 8, Issues 0, Contributed to 4.</desc>
+<rect x=".5" y=".5" width="339" height="189" rx="5" fill="#0d1117" stroke="#30363d"/>
+<text x="22" y="31" font-size="18" font-weight="600" fill="#64ffda">GitHub Stats</text>
+<text x="22" y="51" font-size="11" fill="#a0acb8">Including Plandillo · updated daily</text>
+<circle cx="26" cy="78" r="4.5" fill="#64ffda"/>
+<text x="36" y="82" fill="#c9d1d9" font-size="12">Stars on public projects</text>
+<text x="318" y="82" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">3</text>
+<circle cx="26" cy="100" r="4.5" fill="#64ffda"/>
+<text x="36" y="104" fill="#c9d1d9" font-size="12">Contributions in the last year</text>
+<text x="318" y="104" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">3,987</text>
+<circle cx="26" cy="122" r="4.5" fill="#64ffda"/>
+<text x="36" y="126" fill="#c9d1d9" font-size="12">Pull requests</text>
+<text x="318" y="126" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">8</text>
+<circle cx="26" cy="144" r="4.5" fill="#64ffda"/>
+<text x="36" y="148" fill="#c9d1d9" font-size="12">Issues</text>
+<text x="318" y="148" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">0</text>
+<circle cx="26" cy="166" r="4.5" fill="#64ffda"/>
+<text x="36" y="170" fill="#c9d1d9" font-size="12">Contributed to</text>
+<text x="318" y="170" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">4</text>
+</svg>
