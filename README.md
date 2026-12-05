@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:1a1a2e,100:16213e&height=200&section=header&text=Denys%20Bodrov&fontSize=52&fontColor=e2e8f0&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20SaaS%20Founder%20%E2%80%A2%20Ukraine%20%F0%9F%87%BA%F0%9F%87%A6&descAlignY=58&descSize=16&animation=fadeIn" alt="Denys Bodrov · Full-Stack Engineer · SaaS Founder · Ukraine" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:1a1a2e,100:16213e&height=200&section=header&text=Denys%20Bodrov&fontSize=52&fontColor=e2e8f0&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20SaaS%20Founder%20%E2%80%A2%20Ukraine%20%F0%9F%87%BA%F0%9F%87%A6&descAlignY=58&descSize=16&animation=fadeIn" alt="Denys Bodrov · Backend Developer · SaaS Founder · Ukraine" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Python, Go, Rust and TypeScript · Building Plandillo](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=64FFDA&center=true&vCenter=true&multiline=false&width=600&lines=Python+%2F+Go+%2F+Rust+%2F+TypeScript;Building+Plandillo+for+Claude+and+Codex)](https://github.com/huntly-digital/plandillo)
+[![Go, Python and TypeScript · Event-driven services · Building Plandillo](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=64FFDA&center=true&vCenter=true&multiline=false&width=600&lines=Go+%2F+Python+%2F+TypeScript;Event-driven+services+%26+developer+tools;Building+Plandillo+for+Claude+and+Codex)](https://github.com/huntly-digital/plandillo)
 
 </div>
 
@@ -20,14 +20,14 @@
 name: Denys Bodrov
 country: Ukraine 🇺🇦
 role:
-  - Full-stack engineer
+  - Backend developer
   - Indie SaaS founder
 focus:
-  - Backend architecture & API design
-  - Product analytics & data pipelines
+  - Async APIs & event-driven services
+  - Background workflows & data pipelines
   - Developer tools & AI integrations
   - Performance & reliability
-languages: [Python, Go, Rust, TypeScript]
+languages: [Go, Python, TypeScript, Rust, Swift]
 editor: [JetBrains IDEs, Cursor, VS Code]
 deploy: Docker Swarm via Dokploy
 platform: macOS on Apple Silicon
@@ -48,9 +48,15 @@ I run **3 products** across analytics, HR tech, and job boards. My work spans th
 
 I built **Plandillo** so my coding agents and I can share a task board. I outline a feature in the browser, ask Claude Code to break it into tasks, and have Codex record which tests passed. Both agents update the board through MCP, and I see their changes live.
 
-One Go binary includes the React interface and MCP server. It runs locally with SQLite and supports PostgreSQL for self-hosted workspaces.
+One Go binary includes the React interface and MCP server. It runs locally with SQLite and supports PostgreSQL for self-hosted workspaces. MIT licensed, v1.0 is out.
 
-[Repository](https://github.com/huntly-digital/plandillo) · [Quick start](https://github.com/huntly-digital/plandillo#quick-start) · [Connect an agent](https://github.com/huntly-digital/plandillo#connecting-agents-mcp)
+[Repository](https://github.com/huntly-digital/plandillo) · [Website](https://plandillo.dev) · [Install](https://github.com/huntly-digital/plandillo#install) · [Connect an agent](https://github.com/huntly-digital/plandillo#connecting-agents-mcp)
+
+### 💱 Florin
+
+A privacy-first currency converter for iPhone, iPad and Mac. Type an amount once and see it in every currency you follow: fiat, crypto and gold, offline, with a built-in calculator and a camera price scanner. No account, no ads, no analytics. Built solo in Swift and SwiftUI.
+
+[App Store](https://apps.apple.com/app/id6825271830)
 
 ---
 
@@ -60,8 +66,8 @@ One Go binary includes the React interface and MCP server. It runs locally with 
 
 I design REST APIs, move slow work into background jobs, and build the pipelines that turn events into reports.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-A34827?style=for-the-badge&logo=rust&logoColor=white)
 ![Litestar](https://img.shields.io/badge/Litestar-FF4500?style=for-the-badge)
 ![Granian](https://img.shields.io/badge/Granian-45546C?style=for-the-badge)
@@ -83,6 +89,8 @@ I design REST APIs, move slow work into background jobs, and build the pipelines
 
 **Mobile**
 
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D6EFD?style=for-the-badge&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-6543B5?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android SDK](https://img.shields.io/badge/Android%20SDK-166446?style=for-the-badge&logo=android&logoColor=white)
 ![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase%20Cloud%20Messaging-A63B0A?style=for-the-badge&logo=firebase&logoColor=white)
@@ -162,7 +170,7 @@ I design REST APIs, move slow work into background jobs, and build the pipelines
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/denisbodrov705)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jykitro/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/jykitro)
 
 </div>
