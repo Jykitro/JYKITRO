@@ -12,7 +12,7 @@ STARS = """
 query($login: String!, $endCursor: String) {
   user(login: $login) {
     repositories(ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false, first: 100, after: $endCursor) {
-      nodes { stargazerCount }
+      nodes { stargazerCount releases { totalCount } }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -21,35 +21,37 @@ query($login: String!, $endCursor: String) {
 TOTALS = """
 query($login: String!, $plandillo: ID!) {
   user(login: $login) {
-    contributionsCollection { contributionCalendar { totalContributions } }
-    pullRequests { totalCount }
-    issues { totalCount }
-    repositoriesContributedTo(contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]) { totalCount }
+    contributionsCollection {
+      totalCommitContributions restrictedContributionsCount
+      contributionCalendar { totalContributions }
+    }
   }
-  plandillo: node(id: $plandillo) { ... on Repository { stargazerCount } }
+  plandillo: node(id: $plandillo) { ... on Repository { stargazerCount releases { totalCount } } }
 }
 """
 
 
 def stats(login):
-    stars = sum(
-        repo["stargazerCount"]
+    repos = [
+        repo
         for page in pages("graphql", "-f", f"query={STARS}", "-f", f"login={login}")
         for repo in page["data"]["user"]["repositories"]["nodes"]
-    )
+    ]
     data = json.loads(subprocess.check_output(
         ["gh", "api", "graphql", "-f", f"query={TOTALS}", "-f", f"login={login}", "-f", f"plandillo={PLANDILLO}"],
         text=True,
     ))["data"]
-    user = data["user"]
     if not data["plandillo"]:
         raise ValueError("GitHub returned no data for Plandillo")
+    repos.append(data["plandillo"])
+    year = data["user"]["contributionsCollection"]
+    # The workflow token sees public commits; private work arrives only as one opted-in total.
     return [
-        ("Stars on public projects", stars + data["plandillo"]["stargazerCount"]),
-        ("Contributions in the last year", user["contributionsCollection"]["contributionCalendar"]["totalContributions"]),
-        ("Pull requests", user["pullRequests"]["totalCount"]),
-        ("Issues", user["issues"]["totalCount"]),
-        ("Contributed to", user["repositoriesContributedTo"]["totalCount"]),
+        ("Stars on public projects", sum(repo["stargazerCount"] for repo in repos)),
+        ("Releases published", sum(repo["releases"]["totalCount"] for repo in repos)),
+        ("All contributions (12 mo)", year["contributionCalendar"]["totalContributions"]),
+        ("Public commits (12 mo)", year["totalCommitContributions"]),
+        ("Private contributions (12 mo)", year["restrictedContributionsCount"]),
     ]
 
 
